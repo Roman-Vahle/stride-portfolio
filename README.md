@@ -88,7 +88,7 @@ Developed the frontend and extended and refactored the existing backend implemen
 
 #### Add Requirement
 
-![Add Requirement Form](docs/screenshots/screenshots/requirement-form.png)
+![Add Requirement Form](docs/screenshots/requirement-form.png)
 
 ## Technology Stack
 
