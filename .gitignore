@@ -1,0 +1,14 @@
+
+# IDE configuration
+.idea/
+*.iml
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Sensitive configuration
+.env
+.env.*
